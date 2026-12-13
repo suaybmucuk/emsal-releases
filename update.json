@@ -1,6 +1,6 @@
 ﻿{
-  "version": "0.2.0",
-  "zipUrl": "https://github.com/suaybmucuk/emsal-releases/releases/download/v0.2.0/Emsal-v0.2-win-x64.zip",
-  "sha256": "DE56CDD6B89FE30D793BB59D1E0DE7998A48C5D8094C3DD1B6BF9247C72B7796",
-  "notes": "İlk inceleme sürümü: plan, hissedar, elle atama/kilit/kura, senaryo, nakit akışı, PDF/Excel."
+    "notes":  "Otomatik guncelleme testi: surum 0.2.1. Onceki surumler kendini guncelleyebilir.",
+    "sha256":  "E6B4F8C497BB20F7142CB7CF80BB4ED757B44F778983815ABB354C3358611710",
+    "version":  "0.2.1",
+    "zipUrl":  "https://github.com/suaybmucuk/emsal-releases/releases/download/v0.2.1/Emsal-v0.2.1-win-x64.zip"
 }
